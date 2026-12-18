@@ -10,8 +10,8 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Taho
 .wrap{max-width:820px;margin:0 auto}
 header{text-align:center;padding:8px 0 4px}
 .logo{width:72px;height:72px;border-radius:50%;border:1px solid var(--gold);object-fit:cover}
-h1{font-size:clamp(25px,5vw,34px);margin:14px 0 4px;line-height:1.45}.gold{color:var(--gold)}
-.sub{color:var(--muted);margin:8px 0}
+h1{font-size:clamp(25px,5vw,34px);margin:6px 0 4px;line-height:1.45}.gold{color:var(--gold)}
+.sub{color:var(--muted);margin:8px 0;font-size:16px;line-height:1.9}
 .langbar{display:inline-flex;gap:4px;margin:14px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
 .langbar button{appearance:none;border:0;cursor:pointer;background:transparent;color:var(--muted);font:inherit;font-size:15px;padding:5px 24px;border-radius:999px}
 .langbar button.active{background:var(--gold);color:#191204;font-weight:700}
@@ -23,6 +23,8 @@ a{color:var(--gold);overflow-wrap:anywhere}ul{padding-inline-start:22px;margin:8
 .mailbtn{display:inline-block;background:var(--gold);color:#191204!important;font-weight:700;text-decoration:none;border-radius:999px;padding:6px 20px}
 footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
 [hidden]{display:none!important}
+#toTop{position:fixed;bottom:18px;inset-inline-end:18px;z-index:10;appearance:none;border:1px solid var(--gold);cursor:pointer;background:var(--card);color:var(--gold);font:inherit;font-size:14px;padding:6px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s}
+#toTop.show{opacity:1;pointer-events:auto}
 @media(max-width:560px){body{padding:20px 12px 40px}.card{padding:16px;border-radius:10px}.logo{width:64px;height:64px}}
 </style></head><body><div class="wrap">
 <header>
@@ -215,6 +217,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
 </main>
 
 </div>
+<button id="toTop" type="button" aria-label="العودة إلى أعلى الصفحة" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ العودة إلى الأعلى</button>
 <script>
 function setLang(l){
   var ar=l==='ar';
@@ -229,8 +232,11 @@ function setLang(l){
     document.title=ar?'سياسة الخصوصية | Besoo Recorde':'Privacy Policy | Besoo Recorde';
   document.getElementById('btn-ar').setAttribute('aria-pressed',ar);
   document.getElementById('btn-en').setAttribute('aria-pressed',!ar);
+  var tt=document.getElementById('toTop');if(tt){tt.textContent=ar?'↑ العودة إلى الأعلى':'↑ Back to top';tt.setAttribute('aria-label',ar?'العودة إلى أعلى الصفحة':'Back to top');}
   if(location.hash!=='#'+l)history.replaceState(null,'','#'+l);
 }
+var toTop=document.getElementById('toTop');
+window.addEventListener('scroll',function(){toTop.classList.toggle('show',window.scrollY>400);},{passive:true});
 if(location.hash==='#en')setLang('en');
 </script>
 </body></html>
