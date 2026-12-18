@@ -1,5 +1,10 @@
 # Besoo Recorde — مستودع النشر العام
 
+Developer / المطوّر: Bassel Awaad
+Brand / العلامة التجارية: Besoo technology
+Application / التطبيق: Besoo Recorde
+Contact Email / البريد الإلكتروني: basselawwad36@gmail.com
+
 هذا المستودع العام مخصص **لصفحة سياسة الخصوصية وملفات الإصدار فقط**.
 
 ## ⚠️ ما لا يُنشر هنا أبدًا
@@ -21,7 +26,7 @@ besoo-recorde/            (مستودع عام)
 1. أنشئ حساب GitHub باسم علامتك (Besoo technology) إن لم يوجد.
 2. أنشئ مستودعًا **عامًا** جديدًا، مثال: `besoo-recorde`.
 3. ارفع `index.html` (و`README.md` و`releases/.gitkeep`) إلى جذر المستودع — لا ترفع المصدر أو المفتاح.
-4. بيانات المطور داخل `index.html`: Bassel Awaad — العلامة التجارية Besoo technology — basselawwad36@gmail.com.
+4. بيانات المطور داخل `index.html` بالصيغة الموحدة أعلى هذا الملف.
 5. من المستودع: **Settings ← Pages**، واختر المصدر **Deploy from a branch**، والفرع `main` والمجلد `/ (root)`، ثم احفظ.
 6. بعد دقائق يصبح الرابط جاهزًا بصيغة: `https://<اسم-الحساب>.github.io/besoo-recorde/`
 7. ضع هذا الرابط في:
