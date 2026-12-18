@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحديث Besoo Recorde | Besoo technology</title>
+<meta name="description" content="Latest Besoo Recorde update by developer Bassel Awaad (Besoo technology): version, release notes and download.">
+<style>
+:root{--gold:#c9a227;--bg:#101012;--card:#17171a;--text:#f5f1e6;--muted:#c9c2ae;--line:#33302a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;line-height:1.9;padding:32px 16px 48px}
+.wrap{max-width:820px;margin:0 auto}header{text-align:center;padding:8px 0 4px}
+h1{font-size:clamp(25px,5vw,34px);margin:6px 0 4px;line-height:1.45}.gold{color:var(--gold)}
+.sub{color:var(--muted);margin:8px 0;font-size:16px;line-height:1.9}
+.langbar{display:inline-flex;gap:4px;margin:14px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
+.langbar button{appearance:none;border:0;cursor:pointer;background:transparent;color:var(--muted);font:inherit;font-size:15px;padding:5px 24px;border-radius:999px}
+.langbar button.active{background:var(--gold);color:#191204;font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:14px 0}
+h2{color:var(--gold);font-size:20px;margin:2px 0 10px}
+a{color:var(--gold);overflow-wrap:anywhere}ul{padding-inline-start:22px;margin:8px 0}li{margin:5px 0}
+.btn{display:inline-block;background:var(--gold);color:#191204;font-weight:700;text-decoration:none;padding:12px 34px;border-radius:999px;font-size:17px;margin:10px 0 4px}
+.ver{font-size:22px;font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}[hidden]{display:none!important}
+@media(max-width:560px){body{padding:20px 12px 40px}.card{padding:16px}}
+</style></head>
+<body><div class="wrap">
+<header>
+<h1><span class="gold">Besoo Recorde</span></h1>
+<p class="sub" data-ar>صفحة التحديث الرسمية من Besoo technology</p>
+<p class="sub" data-en hidden>Official update page by Besoo technology</p>
+<div class="langbar">
+<button id="btnAr" class="active" onclick="setLang('ar')">العربية</button>
+<button id="btnEn" onclick="setLang('en')">English</button>
+</div>
+</header>
+
+<section data-ar>
+<div class="card">
+<h2>أحدث إصدار</h2>
+<p class="ver">الإصدار 3.5.3</p>
+<p>المطوّر: Bassel Awaad<br>العلامة التجارية: Besoo technology</p>
+<p><a class="btn" href="releases/BesooRecorder-3.5.3.apk" download>تحميل التحديث</a></p>
+<p class="sub">بعد التحميل، افتح الملف وثبّته فوق النسخة الحالية دون حذفها، فتبقى تسجيلاتك وإعداداتك كما هي.</p>
+</div>
+<div class="card">
+<h2>ما الجديد في هذا الإصدار؟</h2>
+<ul>
+<li>يبدأ التسجيل الآن مباشرة دون عدّاد.</li>
+<li>حُذف قسم معلومات التسجيل من الإعدادات.</li>
+<li>أصبح اسم «لقطة جزء من الشاشة» أوضح.</li>
+<li>شروحات الإعدادات مفهومة في جميع اللغات.</li>
+</ul>
+</div>
+<div class="card">
+<h2>روابط رسمية</h2>
+<p><a href="https://besootechnology12.github.io/#ar">سياسة الخصوصية</a> · <a href="https://besootechnology12.github.io/terms.html#ar">شروط الاستخدام</a></p>
+<p>للتواصل: <a href="mailto:basselawwad36@gmail.com">basselawwad36@gmail.com</a></p>
+</div>
+</section>
+
+<section data-en hidden>
+<div class="card">
+<h2>Latest version</h2>
+<p class="ver">Version 3.5.3</p>
+<p>Developer: Bassel Awaad<br>Brand: Besoo technology</p>
+<p><a class="btn" href="releases/BesooRecorder-3.5.3.apk" download>Download the update</a></p>
+<p class="sub">After downloading, open the file and install it over your current version without uninstalling, so your recordings and settings stay as they are.</p>
+</div>
+<div class="card">
+<h2>What's new in this version?</h2>
+<ul>
+<li>Recording now starts immediately, with no countdown.</li>
+<li>The recording information section was removed from Settings.</li>
+<li>The “Capture part of the screen” name is clearer.</li>
+<li>Settings explanations are understandable in all languages.</li>
+</ul>
+</div>
+<div class="card">
+<h2>Official links</h2>
+<p><a href="https://besootechnology12.github.io/#en">Privacy Policy</a> · <a href="https://besootechnology12.github.io/terms.html#en">Terms of Use</a></p>
+<p>Contact: <a href="mailto:basselawwad36@gmail.com">basselawwad36@gmail.com</a></p>
+</div>
+</section>
+
+<footer>Besoo Recorde · Besoo technology</footer>
+</div>
+<script>
+function setLang(l){
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==='ar')?'rtl':'ltr';
+  document.querySelectorAll('[data-ar]').forEach(e=>e.hidden=(l!=='ar'));
+  document.querySelectorAll('[data-en]').forEach(e=>e.hidden=(l!=='en'));
+  document.getElementById('btnAr').classList.toggle('active',l==='ar');
+  document.getElementById('btnEn').classList.toggle('active',l==='en');
+  history.replaceState(null,'','#'+l);
+}
+if(location.hash==='#en')setLang('en');
+</script>
+</body></html>
