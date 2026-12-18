@@ -1,9 +1,9 @@
 # Besoo Recorde — مستودع النشر العام
 
-Developer / المطوّر: Bassel Awaad
-Brand / العلامة التجارية: Besoo technology
-Application / التطبيق: Besoo Recorde
-Contact Email / البريد الإلكتروني: basselawwad36@gmail.com
+المطوّر: Bassel Awaad
+العلامة التجارية: Besoo technology
+التطبيق: Besoo Recorde
+البريد الإلكتروني: basselawwad36@gmail.com
 
 هذا المستودع العام مخصص **لصفحة سياسة الخصوصية وملفات الإصدار فقط**.
 
