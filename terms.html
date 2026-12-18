@@ -20,6 +20,15 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}[hidd
 #toTop{position:fixed;bottom:18px;inset-inline-end:18px;z-index:10;appearance:none;border:1px solid var(--gold);cursor:pointer;background:var(--card);color:var(--gold);font:inherit;font-size:14px;padding:6px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s}
 #toTop.show{opacity:1;pointer-events:auto}
 @media(max-width:560px){body{padding:20px 12px 40px}.card{padding:16px;border-radius:10px}}
+
+@keyframes besooIn{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes besooGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(201,162,39,0))}50%{filter:drop-shadow(0 0 14px rgba(201,162,39,.45))}}
+header,.card,section,footer{animation:besooIn .65s cubic-bezier(.2,.8,.2,1) both}
+.card:nth-of-type(2),section:nth-of-type(2){animation-delay:.08s}
+.card:nth-of-type(3),section:nth-of-type(3){animation-delay:.16s}
+.card:nth-of-type(4),section:nth-of-type(4){animation-delay:.24s}
+h1,.gold{animation:besooGlow 2.6s ease-in-out 1}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><div class="wrap">
 <header>
 <h1 id="pageTitle">شروط استخدام <span class="gold">Besoo Recorde</span></h1>
