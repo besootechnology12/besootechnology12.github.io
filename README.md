@@ -21,7 +21,7 @@ besoo-recorde/            (مستودع عام)
 1. أنشئ حساب GitHub باسم علامتك (Besoo Technology) إن لم يوجد.
 2. أنشئ مستودعًا **عامًا** جديدًا، مثال: `besoo-recorde`.
 3. ارفع `index.html` (و`README.md` و`releases/.gitkeep`) إلى جذر المستودع — لا ترفع المصدر أو المفتاح.
-4. املأ موضع رابط التواصل داخل `index.html` قبل الرفع (ابحث عن «يُملأ لاحقًا»).
+4. بريد المطور داخل `index.html`: basselawwad36@gmail.com (Bassel Awaad).
 5. من المستودع: **Settings ← Pages**، واختر المصدر **Deploy from a branch**، والفرع `main` والمجلد `/ (root)`، ثم احفظ.
 6. بعد دقائق يصبح الرابط جاهزًا بصيغة: `https://<اسم-الحساب>.github.io/besoo-recorde/`
 7. ضع هذا الرابط في:
@@ -36,4 +36,4 @@ besoo-recorde/            (مستودع عام)
 - المستودع العام: https://github.com/besootechnology12/besootechnology12.github.io
 - صفحة سياسة الخصوصية المنشورة: https://besootechnology12.github.io/
 - نُشرت `index.html` و`README.md` و`releases/.gitkeep` عبر Contents API، وحالة بناء GitHub Pages: `built`، وتُحقق من محتوى الصفحة فعليًا في 18 ديسمبر 2026.
-- ما زال موضع رابط التواصل داخل السياسة يُملأ لاحقًا عند إرسال صاحب التطبيق رابطه.
+- حُدّثت السياسة ببيانات المطور Bassel Awaad وبريده basselawwad36@gmail.com وحالة AdMob الحالية/المستقبلية.
