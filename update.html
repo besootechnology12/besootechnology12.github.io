@@ -20,6 +20,15 @@ a{color:var(--gold);overflow-wrap:anywhere}ul{padding-inline-start:22px;margin:8
 .ver{font-size:22px;font-weight:700}
 footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}[hidden]{display:none!important}
 @media(max-width:560px){body{padding:20px 12px 40px}.card{padding:16px}}
+
+@keyframes besooIn{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes besooGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(201,162,39,0))}50%{filter:drop-shadow(0 0 14px rgba(201,162,39,.45))}}
+header,.card,section,footer{animation:besooIn .65s cubic-bezier(.2,.8,.2,1) both}
+.card:nth-of-type(2),section:nth-of-type(2){animation-delay:.08s}
+.card:nth-of-type(3),section:nth-of-type(3){animation-delay:.16s}
+.card:nth-of-type(4),section:nth-of-type(4){animation-delay:.24s}
+h1,.gold{animation:besooGlow 2.6s ease-in-out 1}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head>
 <body><div class="wrap">
 <header>
@@ -35,14 +44,16 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}[hidd
 <section data-ar>
 <div class="card">
 <h2>أحدث إصدار</h2>
-<p class="ver">الإصدار 3.6.6</p>
+<p class="ver">الإصدار 3.6.7</p>
 <p>المطوّر: Bassel Awaad<br>العلامة التجارية: Besoo technology</p>
-<p><a class="btn" href="releases/BesooRecorder-3.6.6.apk" download>تحميل التحديث</a></p>
+<p><a class="btn" href="releases/BesooRecorder-3.6.7.apk" download>تحميل التحديث</a></p>
 <p class="sub">بعد التحميل، افتح الملف وثبّته فوق النسخة الحالية دون حذفها، فتبقى تسجيلاتك وإعداداتك كما هي.</p>
 </div>
 <div class="card">
 <h2>ما الجديد في هذا الإصدار؟</h2>
 <ul>
+<li>علامة قلم أعلى يسار كل فيديو في المكتبة تفتح المزيد: قص وإعادة تسمية ومشاركة وحذف، وحُذف خيار طريقة ضغط الفيديو فأصبح الترميز تلقائيًا بأفضل ما يدعمه جهازك.</li>
+<li>تقليل ضوضاء أقوى قابل للقياس، ودخول أسرع بتأثير حركي أنيق، وأداء أخف في المكتبة والمصغرات والمؤقتات.</li>
 <li>كاميرا الوجه مقفلة افتراضيًا عند تحميل التطبيق وأول تشغيل، ولا تعمل إلا إذا فعّلتها بنفسك من الإعدادات؛ واختيارك المحفوظ السابق يبقى كما هو.</li>
 <li>عند الضغط على «إنهاء الرسم» تُحذف كل الخطوط والرسومات فورًا مع بقاء التسجيل يعمل.</li>
 <li>تحسين صوت حقيقي فعال: تقليل أقوى لطنين الكهرباء وتوافقياته والهسهسة وضوضاء الخلفية ببوابة تكيفية، وموازنة مستوى ووضوح كلام وضغط ومحدد قمم تلقائيًا أثناء التسجيل، دون وعد بإزالة الضوضاء كاملة.</li>
@@ -62,14 +73,16 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}[hidd
 <section data-en hidden>
 <div class="card">
 <h2>Latest version</h2>
-<p class="ver">Version 3.6.6</p>
+<p class="ver">Version 3.6.7</p>
 <p>Developer: Bassel Awaad<br>Brand: Besoo technology</p>
-<p><a class="btn" href="releases/BesooRecorder-3.6.6.apk" download>Download the update</a></p>
+<p><a class="btn" href="releases/BesooRecorder-3.6.7.apk" download>Download the update</a></p>
 <p class="sub">After downloading, open the file and install it over your current version without uninstalling, so your recordings and settings stay as they are.</p>
 </div>
 <div class="card">
 <h2>What's new in this version?</h2>
 <ul>
+<li>A pencil mark at the top-left of every library video opens More: trim, rename, share and delete. The video compression method option was removed; encoding is now automatic with the best your device supports.</li>
+<li>Stronger measurable noise reduction, a faster entrance with an elegant motion effect, and lighter performance in the library, thumbnails and timers.</li>
 <li>The facecam is off by default when you install and first open the app, and only turns on if you enable it yourself in Settings; your previously saved choice stays as it is.</li>
 <li>Pressing “End drawing” now deletes all lines and drawings immediately while recording keeps running.</li>
 <li>Real, effective audio improvement: stronger reduction of mains hum and its harmonics, hiss and background noise with an adaptive gate, plus automatic level balancing, speech clarity, compression and peak limiting while recording, without promising complete noise removal.</li>
