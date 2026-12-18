@@ -21,7 +21,7 @@ besoo-recorde/            (مستودع عام)
 1. أنشئ حساب GitHub باسم علامتك (Besoo technology) إن لم يوجد.
 2. أنشئ مستودعًا **عامًا** جديدًا، مثال: `besoo-recorde`.
 3. ارفع `index.html` (و`README.md` و`releases/.gitkeep`) إلى جذر المستودع — لا ترفع المصدر أو المفتاح.
-4. بريد المطور داخل `index.html`: basselawwad36@gmail.com (Besoo technology).
+4. بيانات المطور داخل `index.html`: Bassel Awaad — العلامة التجارية Besoo technology — basselawwad36@gmail.com.
 5. من المستودع: **Settings ← Pages**، واختر المصدر **Deploy from a branch**، والفرع `main` والمجلد `/ (root)`، ثم احفظ.
 6. بعد دقائق يصبح الرابط جاهزًا بصيغة: `https://<اسم-الحساب>.github.io/besoo-recorde/`
 7. ضع هذا الرابط في:
@@ -36,15 +36,15 @@ besoo-recorde/            (مستودع عام)
 - المستودع العام: https://github.com/besootechnology12/besootechnology12.github.io
 - صفحة سياسة الخصوصية المنشورة: https://besootechnology12.github.io/
 - نُشرت `index.html` و`README.md` و`releases/.gitkeep` عبر Contents API، وحالة بناء GitHub Pages: `built`، وتُحقق من محتوى الصفحة فعليًا في 18 ديسمبر 2026.
-- حُدّثت السياسة ببيانات المطور Besoo technology وبريده basselawwad36@gmail.com وحالة AdMob الحالية/المستقبلية.
+- حُدّثت السياسة ببيانات المطور Bassel Awaad والعلامة التجارية Besoo technology والبريد basselawwad36@gmail.com وحالة AdMob الحالية/المستقبلية.
 
 ## تحديث 2026-12-18 — هوية مثبتة وتصميم Premium
-- الاسم الرسمي **Besoo Recorde** فقط، المطور Besoo technology، البريد basselawwad36@gmail.com.
-- فحص v3.4.7: لا AdMob/Google Mobile Ads SDK ولا INTERNET ولا تحليلات/تتبع؛ التسجيلات محلية. Data Safety الحالية: لا جمع ولا مشاركة.
+- الاسم الرسمي **Besoo Recorde** فقط، المطور والمسؤول Bassel Awaad، العلامة التجارية Besoo technology، البريد basselawwad36@gmail.com.
+- فحص v3.4.8: لا AdMob/Google Mobile Ads SDK ولا INTERNET ولا تحليلات/تتبع؛ التسجيلات محلية. Data Safety الحالية: لا جمع ولا مشاركة.
 - الموقع متجاوب ذهبي أسود مع زر تبديل عربي/إنجليزي وشعار رسمي مضمّن: https://besootechnology12.github.io/
 
 ## تحديث هوية 2026-12-18
-- المطور: Besoo technology — basselawwad36@gmail.com — التطبيق: Besoo Recorde.
+- المطور: Bassel Awaad — العلامة التجارية: Besoo technology — basselawwad36@gmail.com — التطبيق: Besoo Recorde.
 
 ## تحديث نص السياسة 2026-12-18
 - وُضع نص سياسة الخصوصية الإنجليزية الذي أرسله بيسو (13 بندًا، سريان 18 ديسمبر 2026) في قسم English، مع ترجمة عربية فصيحة مطابقة في قسم Arabic، بنفس التصميم وزر اللغة.
