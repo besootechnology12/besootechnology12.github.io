@@ -31,3 +31,9 @@ besoo-recorde/            (مستودع عام)
 
 ## ملاحظة
 لم يُنشر أي شيء بعد؛ هذه حزمة تجهيز فقط، والنشر الفعلي يتم بحساب صاحب التطبيق.
+
+## حالة النشر المتحقق منها
+- المستودع العام: https://github.com/besootechnology12/besootechnology12.github.io
+- صفحة سياسة الخصوصية المنشورة: https://besootechnology12.github.io/
+- نُشرت `index.html` و`README.md` و`releases/.gitkeep` عبر Contents API، وحالة بناء GitHub Pages: `built`، وتُحقق من محتوى الصفحة فعليًا في 18 ديسمبر 2026.
+- ما زال موضع رابط التواصل داخل السياسة يُملأ لاحقًا عند إرسال صاحب التطبيق رابطه.
