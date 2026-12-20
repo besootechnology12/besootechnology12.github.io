@@ -45,14 +45,15 @@ h1,.gold{animation:besooGlow 2.6s ease-in-out 1}
 <section data-ar>
 <div class="card">
 <h2>أحدث إصدار</h2>
-<p class="ver">الإصدار 3.7.61</p>
+<p class="ver">الإصدار 3.7.62</p>
 <p>المطوّر: Bassel Awaad<br>العلامة التجارية: Besoo technology</p>
-<p><a class="btn" href="releases/BesooRecorder-3.7.61.apk" download>تحميل التحديث</a></p>
+<p><a class="btn" href="releases/BesooRecorder-3.7.62.apk" download>تحميل التحديث</a></p>
 <p class="sub">بعد التحميل، افتح الملف وثبّته فوق النسخة الحالية دون حذفها، فتبقى تسجيلاتك وإعداداتك كما هي.</p>
 </div>
 <div class="card">
 <h2>ما الجديد في هذا الإصدار؟</h2>
 <ul>
+<li>نفّذنا شكل 6 الذي اخترته بجانب «جاهز للتسجيل» وجعلنا حجمه مناسبًا لحجم النص المجاور نفسه: قطر الشكل يُحسب من حجم خط النص فيكبر ويصغر معه ومع تكبير خط النظام، فلا يبدو أكبر ولا أصغر من النص. الشكل كورة خضراء لامعة ثابتة الحجم والمكان، حولها حلقة خضراء رفيعة وقطع متقطعة خضراء وذهبية دوّارة بهدوء، ويظهر باتجاه اللغة في اللغات التسع، يمين النص في العربية ويساره في غيرها، وبألوان واضحة في الليلي والنهاري، ويتوقف رسمه فور مغادرة الشاشة حتى لا يستهلك إطارات في الخلفية. لم يتغير أي شيء آخر ولم تُحذف أي ميزة.</li>
 <li>نفّذنا شكل 6 الذي اخترته بجانب «جاهز للتسجيل»: كورة خضراء لامعة ثابتة الحجم والمكان، حولها حلقة خضراء رفيعة وقطع متقطعة خضراء وذهبية دوّارة بهدوء، بحجم أصغر قليلًا كما في المعاينة المعتمدة. يظهر الشكل باتجاه اللغة في اللغات التسع، يمين النص في العربية ويساره في غيرها، وبألوان واضحة في الليلي والنهاري، ويتوقف رسمه فور مغادرة الشاشة حتى لا يستهلك إطارات في الخلفية. لم يتغير أي شيء آخر ولم تُحذف أي ميزة.</li>
 <li>راجعنا مشكلة المساحة الفعلية وبحثنا في أدوات أندرويد الرسمية: كان الرقم المعروض يأتي من مساحة الكتابة الاحتياطية الأصغر في StatFs ومن أقل وحدة تخزين، فلا يطابق رقم إعدادات الهاتف. أصبح الرقم المعروض من StorageStatsManager.getFreeBytes(UUID_DEFAULT) الرسمية المصممة للعرض كما في إعدادات التخزين من أندرويد 8 فأحدث، وقبلها من وحدة التخزين الأساسية نفسها. قرارات الأمان ومنع التسجيل والحفظ قبل النفاد تبقى على المساحة القابلة للكتابة فعلًا وما يستطيع النظام تخصيصه، حتى لا نبالغ في الأمان. يتجدد الرقم كل ثانيتين وينقص أثناء التسجيل، في اللغات التسع والليلي والنهاري.</li>
 <li>بحثنا في أدوات أندرويد الرسمية وطبّقنا أقوى تركيبة تعرف مساحة كل جهاز بالضبط: قياس StatFs الفعلي للمساحة الحرة المتاحة للتطبيقات، مع معرفة كل وحدة تخزين بمعرّفها الرسمي UUID من StorageManager فلا تُحسب الوحدة مرتين ولا تختلط بغيرها، ومجلد الوحدة الأساسية الرسمي، وفحص أقصى ما يستطيع النظام تخصيصه فعلًا حتى لا يُمنع تسجيل يقدر النظام على تخصيص مساحته. أداة المساحة المتاحة في أعلى الإعدادات تتجدد كل ثانيتين فتنقص حقيقيًا أثناء التسجيل، وتنبيه «المساحة قربت تنفذ» عند أقل من 500 ميغابايت، وحفظ قبل النفاد الفعلي. ومعها الشكل المتفق عليه: نص الأسفل أبيض عادي مختصر بلا همزات وخلفيته على قد الكلام وفي منتصف الأسفل، ولا نص لسلاسة 4K، ولا نصوص لأدوات الرسم ما عدا إنهاء الرسم، وحذف سهم حول التطبيق. في اللغات التسع والليلي والنهاري.</li>
@@ -124,14 +125,15 @@ h1,.gold{animation:besooGlow 2.6s ease-in-out 1}
 <section data-en hidden>
 <div class="card">
 <h2>Latest version</h2>
-<p class="ver">Version 3.7.61</p>
+<p class="ver">Version 3.7.62</p>
 <p>Developer: Bassel Awaad<br>Brand: Besoo technology</p>
-<p><a class="btn" href="releases/BesooRecorder-3.7.61.apk" download>Download the update</a></p>
+<p><a class="btn" href="releases/BesooRecorder-3.7.62.apk" download>Download the update</a></p>
 <p class="sub">After downloading, open the file and install it over your current version without uninstalling, so your recordings and settings stay as they are.</p>
 </div>
 <div class="card">
 <h2>What's new in this version?</h2>
 <ul>
+<li>We implemented the shape 6 you chose beside “Ready to record” and made its size suitable for the text beside it: the shape diameter is calculated from that text's font size, so it grows and shrinks with the text and with enlarged system font, never looking larger or smaller than the text. It is a glossy green ball fixed in size and place, with a thin green ring and gently rotating dashed green-and-gold segments around it. It follows the language direction in all nine languages, to the right of the text in Arabic and to the left in the others, with clear colors in day and night themes, and its drawing stops as soon as you leave the screen so it uses no frames in the background. Nothing else changed and no feature was removed.</li>
 <li>We implemented the shape 6 you chose beside “Ready to record”: a glossy green ball fixed in size and place, with a thin green ring and gently rotating dashed green-and-gold segments around it, slightly smaller as in the approved preview. It follows the language direction in all nine languages, to the right of the text in Arabic and to the left in the others, with clear colors in day and night themes, and its drawing stops as soon as you leave the screen so it uses no frames in the background. Nothing else changed and no feature was removed.</li>
 <li>We researched the official Android tools and applied the strongest combination that knows each device's space exactly: the real StatFs measurement of free space available to apps, identifying every storage volume by its official StorageManager UUID so no volume is counted twice or mixed with another, the official primary-volume directory, and checking the maximum the system can actually allocate so a recording the system can make room for is never blocked. The available-space tool at the top of Settings refreshes every two seconds and really decreases while recording, with a “Space almost full” warning under 500 MB and saving before space truly runs out. With the agreed style: plain white shortened bottom text with no hamza marks, background exactly fitting the words, centered at the bottom, no 4K smoothness text, no drawing-tool texts except End drawing, and the About arrow removed. In all nine languages, day and night.</li>
 <li>We deleted the “Privacy & info” name and its arrow completely from the bottom of Settings in all nine languages, while the privacy text, privacy policy, terms of use and About the app texts all remain together in the center as they were. Bottom-of-screen text is now exactly centered at the bottom, not shifted left: the text center itself sits on the pill and screen center with exactly symmetric side padding, and the app icon at the edge no longer pushes it aside, in every notice including the 4K smoothness setting, pause, resume, saved, cancel and drawing tools, in all nine languages, day and night. No feature was removed and nothing else changed.</li>
