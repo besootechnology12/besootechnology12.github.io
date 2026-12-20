@@ -45,15 +45,15 @@ h1,.gold{animation:besooGlow 2.6s ease-in-out 1}
 <section data-ar>
 <div class="card">
 <h2>أحدث إصدار</h2>
-<p class="ver">الإصدار 3.7.68</p>
+<p class="ver">الإصدار 3.7.69</p>
 <p>المطوّر: Bassel Awaad<br>العلامة التجارية: Besoo technology</p>
-<p><a class="btn" href="releases/BesooRecorder-3.7.68.apk" download>تحميل التحديث</a></p>
+<p><a class="btn" href="releases/BesooRecorder-3.7.69.apk" download>تحميل التحديث</a></p>
 <p class="sub">بعد التحميل، افتح الملف وثبّته فوق النسخة الحالية دون حذفها، فتبقى تسجيلاتك وإعداداتك كما هي.</p>
 </div>
 <div class="card">
 <h2>ما الجديد في هذا الإصدار؟</h2>
 <ul>
-<li>We reviewed the whole app again and fixed real errors without adding any harmful tool or new external library: modern Back no longer exits selection or trim by mistake, player and trim screens no longer go under system bars, large libraries load in batches with Show more so weak devices stay fast, and failed thumbnails are not retried endlessly. The countdown now also shows inside the app with its remaining number and a cancel button, requests overlay permission when needed, and its notification shows the number. We fixed player position and tab/search/selection restore on rotation or language/theme change, stale quality probes no longer compete with the newest one, permissions are requested only when actually needed, delete/rename run in the background, and repeated taps no longer open duplicate windows. We removed unneeded permissions, hardened announcement/update checks with shorter timeouts and no redirects, and a pending screenshot now ends automatically. The countdown stays centered with no background and follows the chosen time, Custom mode stays removed, and no feature was removed.</li>
+<li>أصلحنا سبب خروج التطبيق تلقائيًا فور فتحه على الهواتف الحديثة: كان تسجيل زر الرجوع التنبؤي نفسه يُعامل خطأً كضغطة رجوع فيغلق الشاشة الرئيسية وشاشة القص قبل أن يلمس المستخدم أي شيء. الآن لا يعمل الرجوع إلا عند ضغطه فعليًا، والرجوع أثناء التحديد يخرج من التحديد فقط. وأصلحنا أيضًا إعادة إنشاء الشاشة الرئيسية والمشغّل عند كل تدوير أو طي أو تقسيم شاشة في وضع مظهر النظام؛ لا تُعاد الشاشة الآن إلا إذا تغيّر الليلي والنهاري فعليًا. وأصلحنا خلط نص ما الجديد بين العربية والإنجليزية في صفحة التحديث. راجعنا التطبيق واختبرنا مجموعات الاختبار الأربع والعشرين كلها وفحص Lint بصفر أخطاء. لم تُحذف أي ميزة ولم تُضف أداة ضارة أو مكتبة خارجية جديدة.</li>
 </ul>
 <h2>إصدارات سابقة</h2>
 <ul>
@@ -135,18 +135,19 @@ h1,.gold{animation:besooGlow 2.6s ease-in-out 1}
 <section data-en hidden>
 <div class="card">
 <h2>Latest version</h2>
-<p class="ver">Version 3.7.68</p>
+<p class="ver">Version 3.7.69</p>
 <p>Developer: Bassel Awaad<br>Brand: Besoo technology</p>
-<p><a class="btn" href="releases/BesooRecorder-3.7.68.apk" download>Download the update</a></p>
+<p><a class="btn" href="releases/BesooRecorder-3.7.69.apk" download>Download the update</a></p>
 <p class="sub">After downloading, open the file and install it over your current version without uninstalling, so your recordings and settings stay as they are.</p>
 </div>
 <div class="card">
 <h2>What's new in this version?</h2>
 <ul>
-<li>The pre-recording countdown is now centered on screen at a suitable size that does not fill it, with no background at all: a glowing gold number between gold corner brackets with a small ●REC above it. It counts according to the time you chose: 3 counts 3 to 1, 5 counts 5 to 1, 10 counts 10 to 1, and with no countdown recording starts immediately. It never appears in the video, and you cancel from the recording notification. We removed the Custom quality mode; the ready modes remain: High, Balanced and Space saver, with every setting still adjustable below. We lightened the app and made it faster and smoother on modern and weak devices: no quality probing at app entry, instant response on Start recording and every button, recording start without waiting, background storage measurement, lighter audio and drawing, and unused resources removed so the app is smaller. We reviewed the whole app and fixed real errors in the frame-pacing fallback, recording recovery, face camera, countdown cancellation and long-recording saving. No other feature was removed.</li>
+<li>Fixed the app closing automatically as soon as it opened on modern phones: registering the predictive Back callback itself was wrongly treated as a Back press, closing Home and Trim before the user touched anything. Back now runs only on an actual Back press, and Back during selection exits selection only. Also fixed Home and Player being recreated on every rotation, fold or split-screen change in system-theme mode; they now recreate only when light/dark actually changes. Fixed the Arabic/English What's New mix-up on the update page. All 24 test groups passed and Lint reported 0 errors. No feature was removed and no harmful tool or new external library was added.</li>
 </ul>
 <h2>Previous versions</h2>
 <ul>
+<li>We reviewed the whole app again and fixed real errors without adding any harmful tool or new external library: modern Back no longer exits selection or trim by mistake, player and trim screens no longer go under system bars, large libraries load in batches with Show more so weak devices stay fast, and failed thumbnails are not retried endlessly. The countdown now also shows inside the app with its remaining number and a cancel button, requests overlay permission when needed, and its notification shows the number. We fixed player position and tab/search/selection restore on rotation or language/theme change, stale quality probes no longer compete with the newest one, permissions are requested only when actually needed, delete/rename run in the background, and repeated taps no longer open duplicate windows. We removed unneeded permissions, hardened announcement/update checks with shorter timeouts and no redirects, and a pending screenshot now ends automatically. The countdown stays centered with no background and follows the chosen time, Custom mode stays removed, and no feature was removed.</li>
 <li>REC is now white and exactly aligned with the red dot center, not raised. Added a professional pre-recording countdown in recording settings: none, 3, 5 or 10 seconds, with a gold ring, clear number and cancel button; it never appears in the video. Added automatic internal recovery for recordings closed suddenly, with no icon or button: completed segments are saved about every 15 seconds and joined into the gallery on next app entry. Added ready quality modes: High, Balanced, Space saver and Custom. Full app audit fixes: old/duplicate announcement notifications, trim editor theme, launcher shortcut in all nine languages, and extra speed and smoothness for weak devices. No feature was removed.</li>
 <li>We left the REC badge exactly where it was beside “Ready to record” without moving it, and made the REC text sit exactly beside the red dot in the same red as the dot and border, fixed in size and suitable for the text beside it with its dot pulsing calmly, following the language direction in all nine languages, day and night. Nothing else changed and no feature was removed.</li>
 <li>We made the app much faster and every button excellently smooth when pressed: instant press response in the same touch frame, instant switching between Home, My recordings and Settings with no delay animation, no screen rebuild on return when nothing changed, caching for font, density and translation on the hottest paths, and quality verification starting earlier in the background without blocking any button. With the red REC badge beside “Ready to record”, storage and GB calculation removed, and the smaller, slightly higher, clearer bottom-notice pill from the previous version, in all nine languages, day and night. No feature was removed.</li>
